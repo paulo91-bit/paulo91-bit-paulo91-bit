@@ -1,9 +1,15 @@
-<img src="https://github.com/paulo91-bit.png" align="right" width="150" height="150" alt="Paul Attah" />
+<div align="center">
+  <img src="https://github.com/paulo91-bit.png" width="150" height="150" alt="Paul Attah" style="border-radius: 50%;" />
 
-# `> whoami` 🧑‍💻
-**Paul Attah** | Senior Cloud, DevOps & AI Engineer ☁️🤖
+  # `> whoami` 🧑‍💻
+  **Paul Attah**
+  
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2671E5&center=true&vCenter=true&width=500&lines=Senior+Cloud,+DevOps+%26+AI+Engineer;Eliminating+%22ClickOps%22;Automating+Infrastructure;Building+AI+Integrations)](https://git.io/typing-svg)
 
-> I build systems that don't go down, automate tasks I refuse to do twice, and integrate AI to make it all smarter. *Eliminating "ClickOps" one Terraform script at a time.*
+  *I build systems that don't go down, automate tasks I refuse to do twice, and integrate AI to make it all smarter.*
+</div>
+
+---
 
 ### 💻 `cat /etc/skills`
 
