@@ -1,20 +1,26 @@
-# Hi there, I'm Paul Attah 👋
+# Paul Attah
+**Senior Cloud, DevOps & AI Engineer**
 
-**Senior Cloud, DevOps & AI Engineer** ☁️ 🤖
+---
 
-I specialize in bridging the gap between infrastructure and software. I spend my days automating manual processes, building dual-stack AI platforms, and securing cloud environments across GCP, Azure, and AWS. I thrive on eliminating "ClickOps" and modernizing systems.
+I am a Senior Infrastructure and Platform Engineer specializing in high-availability cloud architecture, DevOps automation, and dual-stack AI integrations. With a strong focus on eliminating configuration drift and modernizing legacy systems, I architect secure, scalable, and resilient environments across Google Cloud Platform (GCP), Azure, and AWS.
 
-### 🛠️ My Tech Stack
-* **Cloud & Infra:** GCP, Azure, AWS, Proxmox, VMware
-* **DevOps & IaC:** Terraform, Docker, GitHub Actions, Azure DevOps
-* **Languages:** Python, Bash, TypeScript 
-* **Security & Ops:** Microsoft Sentinel (SIEM), Zero-Trust IAM, Grafana
+### ⚙️ Core Competencies
 
-### 🚀 What I'm currently working on
-* Architecting secure, high-availability infrastructure for enterprise clients.
-* Building AI-driven applications and semantic search tools (check out my pinned repos!).
-* Automating everything I possibly can.
+* **Cloud Architecture & Virtualization:** GCP, AWS, Azure, VMware, Proxmox
+* **Infrastructure as Code (IaC) & CI/CD:** Terraform, Docker, GitHub Actions, Azure DevOps
+* **Software Engineering & Scripting:** Python, TypeScript, Bash
+* **Security & Observability:** Microsoft Sentinel (SIEM), Zero-Trust IAM, Grafana, Prometheus
 
-### 📫 Let's Connect!
-* **LinkedIn:** https://www.linkedin.com/in/attah-paul-8a1678159/
+### 🚀 Current Focus
+
+* **Enterprise Infrastructure:** Architecting highly secure, multi-cloud environments for B2B clients.
+* **AI Integration:** Developing AI-driven semantic search applications and data pipelines.
+* **DevOps Automation:** Standardizing deployment workflows and reducing system latency through advanced CI/CD practices.
+
+---
+
+### 📫 Connect with Me
 * **Email:** attahattah37@gmail.com
+* **LinkedIn:** [Insert your LinkedIn URL here]
+* **Portfolio:** [Insert your Portfolio URL here]
