@@ -1,16 +1,16 @@
 <div align="center">
 
-# `> whoami` 🧑‍💻
+# ⚡ Paul Attah
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2671E5&center=true&vCenter=true&width=600&lines=Paul+Attah;Senior+Cloud,+DevOps+%26+AI+Engineer;Eliminating+%22ClickOps%22;Automating+Infrastructure;Building+AI+Integrations)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Senior+Cloud+Architect;DevOps+%26+Platform+Engineer;AI+Integration+Specialist;Eliminating+%22ClickOps%22+Daily)](https://git.io/typing-svg)
 
-*I build systems that don't go down, automate tasks I refuse to do twice, and integrate AI to make it all smarter.*
+*Architecting fault-tolerant systems, automating the mundane, and securing the cloud.*
 
 </div>
 
----
+<br>
 
-### 💻 `cat /etc/skills`
+### 💻 `paulo@root:~$ cat /etc/skills`
 
 **Cloud & Infra:** ![GCP](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat-square&logo=google-cloud&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat-square&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white) ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
 
@@ -20,11 +20,14 @@
 
 **SecOps & Observability:** `Microsoft Sentinel` `|` `Zero-Trust IAM` `|` `Grafana`
 
-### 🚀 `tail -f /var/log/current_projects`
+<br>
+
+### 🚀 `paulo@root:~$ tail -f /var/log/active_processes.json`
 ```json
 {
+  "mission": "Zero-downtime deployments",
   "architecting": "Secure, multi-cloud enterprise infrastructure",
-  "building": "AI-driven semantic search applications",
+  "building": "AI-driven semantic search pipelines",
   "automating": "Literally everything I possibly can",
   "deployment_strategy": "Never pushing to production on a Friday 🍻"
 }
