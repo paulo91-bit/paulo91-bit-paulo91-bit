@@ -1,3 +1,5 @@
+<img src="https://github.com/paulo91-bit.png" align="right" width="150" height="150" alt="Paul Attah" />
+
 # `> whoami` 🧑‍💻
 **Paul Attah** | Senior Cloud, DevOps & AI Engineer ☁️🤖
 
