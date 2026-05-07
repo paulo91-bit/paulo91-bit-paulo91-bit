@@ -16,5 +16,5 @@ I specialize in bridging the gap between infrastructure and software. I spend my
 * Automating everything I possibly can.
 
 ### 📫 Let's Connect!
-* **LinkedIn:** [Your LinkedIn URL]
+* **LinkedIn:** https://www.linkedin.com/in/attah-paul-8a1678159/
 * **Email:** attahattah37@gmail.com
